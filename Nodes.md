@@ -1,6 +1,6 @@
 A Node is a device (like an esp32) that manages sensors and actuators. It connects to the server via MQTT.<p>
 
-A node is structured as follows <p>
+A # Node # is structured as follows <p>
 
 # Node <p>
 name: Name of the Node <p>
