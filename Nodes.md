@@ -6,4 +6,4 @@ A **Node** is structured as follows <p>
 **name**: Name of the Node <p>
 **type**: Type of the Board (e.g. esp32) <p>
 **sensors**: An Array containing a number of **Sensors** managed by this node <p>
-**actuators**: An Array containing a number of **_Actuators_** managed by this node <p>
+**actuators**: An Array containing a number of **__Actuators__** managed by this node <p>
