@@ -1,9 +1,9 @@
-A Node is a device (like an esp32) that manages sensors and actuators. It connects to the server via MQTT.<p>
+A **Node **is a device (like an esp32) that manages sensors and actuators. It connects to the server via MQTT.<p>
 
-A # Node is structured as follows <p>
+A **Node **is structured as follows <p>
 
-# Node <p>
+## Node <p>
 name: Name of the Node <p>
 type: Type of the Board (e.g. esp32) <p>
-sensors: An Array containing a number of ### Sensors ### managed by this node <p>
-actuators: An Array containing a number of ### Actuators ### managed by this node <p>
+sensors: An Array containing a number of **Sensors **managed by this node <p>
+actuators: An Array containing a number of **Actuators **managed by this node <p>
